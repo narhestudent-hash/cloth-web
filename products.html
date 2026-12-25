@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shop the latest WEARGLAM fashion collection.">
+  <title>WEARGLAM — Shop the Collection</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="products.css">
+  <script src="products.js" defer></script>
+</head>
+<body class="shop-page">
+  <div class="shop-announcement">NEW SEASON, NEW YOU <span>—</span> FREE SHIPPING ON ORDERS OVER ₹1,999</div>
+  <header class="shop-header">
+    <a class="shop-logo" href="index.html">WEAR<span>GLAM</span></a>
+    <nav class="shop-nav">
+      <a href="#all-products">SHOP ALL</a>
+      <a href="#all-products" data-filter-link="women">WOMEN</a>
+      <a href="#all-products" data-filter-link="men">MEN</a>
+      <a href="#all-products" data-filter-link="accessories">ACCESSORIES</a>
+    </nav>
+    <div class="shop-actions">
+      <span id="welcomeUser">WELCOME</span>
+      <button class="cart-button" type="button" aria-label="Shopping cart">CART (<span id="cartCount">0</span>)</button>
+      <button class="logout-button" id="logoutButton" type="button">LOG OUT</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="shop-hero">
+      <div>
+        <p class="shop-eyebrow">THE NEW-SEASON EDIT / 2026</p>
+        <h1>Find your<br><span>kind of style.</span></h1>
+        <p>Everyday essentials. Standout pieces. All you.</p>
+        <a href="#all-products" class="shop-cta">SHOP THE COLLECTION ↗</a>
+      </div>
+      <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1100&q=85" alt="Friends exploring contemporary fashion">
+    </section>
+
+    <section class="products-section" id="all-products">
+      <div class="products-heading">
+        <div><p class="shop-eyebrow">CURATED FOR YOUR EVERYDAY</p><h2>Shop the <span>edit</span></h2></div>
+        <p id="productCount">6 pieces</p>
+      </div>
+      <div class="filter-row" aria-label="Filter products">
+        <button class="filter-button active" data-filter="all">ALL</button>
+        <button class="filter-button" data-filter="women">WOMEN</button>
+        <button class="filter-button" data-filter="men">MEN</button>
+        <button class="filter-button" data-filter="accessories">ACCESSORIES</button>
+      </div>
+      <div class="shop-product-grid" id="productGrid">
+        <article class="shop-product" data-category="women">
+          <div class="shop-product-image"><img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=800&q=85" alt="Women's modern outfit"><span>NEW IN</span></div>
+          <div class="shop-product-info"><div><h3>Everyday statement</h3><p>Women · Modern edit</p></div><b>₹1,899</b></div>
+          <button class="add-cart" data-product="Everyday statement" data-price="1899">ADD TO CART +</button>
+        </article>
+        <article class="shop-product" data-category="women">
+          <div class="shop-product-image"><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=85" alt="Casual women's fashion"><span>BESTSELLER</span></div>
+          <div class="shop-product-info"><div><h3>Weekend essential</h3><p>Women · Everyday edit</p></div><b>₹1,499</b></div>
+          <button class="add-cart" data-product="Weekend essential" data-price="1499">ADD TO CART +</button>
+        </article>
+        <article class="shop-product" data-category="women">
+          <div class="shop-product-image"><img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=800&q=85" alt="Contemporary women's outfit"></div>
+          <div class="shop-product-info"><div><h3>City girl energy</h3><p>Women · New season</p></div><b>₹2,199</b></div>
+          <button class="add-cart" data-product="City girl energy" data-price="2199">ADD TO CART +</button>
+        </article>
+        <article class="shop-product" data-category="men">
+          <div class="shop-product-image"><img src="https://images.unsplash.com/photo-1516257984-b1b4d707412e?auto=format&fit=crop&w=800&q=85" alt="Men's casual fashion"><span>JUST IN</span></div>
+          <div class="shop-product-info"><div><h3>Off-duty classic</h3><p>Men · Casual edit</p></div><b>₹1,799</b></div>
+          <button class="add-cart" data-product="Off-duty classic" data-price="1799">ADD TO CART +</button>
+        </article>
+        <article class="shop-product" data-category="men">
+          <div class="shop-product-image"><img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=800&q=85" alt="Men's smart casual outfit"></div>
+          <div class="shop-product-info"><div><h3>Everyday layers</h3><p>Men · Essential edit</p></div><b>₹2,099</b></div>
+          <button class="add-cart" data-product="Everyday layers" data-price="2099">ADD TO CART +</button>
+        </article>
+        <article class="shop-product" data-category="accessories">
+          <div class="shop-product-image"><img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=800&q=85" alt="Minimal everyday handbag"><span>FAVOURITE</span></div>
+          <div class="shop-product-info"><div><h3>Carry-all mini</h3><p>Accessories · Daily edit</p></div><b>₹1,299</b></div>
+          <button class="add-cart" data-product="Carry-all mini" data-price="1299">ADD TO CART +</button>
+        </article>
+      </div>
+      <p class="cart-feedback" id="cartFeedback" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer class="shop-footer">
+    <a class="shop-logo" href="web1.html">WEAR<span>GLAM</span></a>
+    <p>Dress like you mean it. © 2026 WEARGLAM</p>
+    <a href="#">BACK TO TOP ↑</a>
+  </footer>
+</body>
+</html>
